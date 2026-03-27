@@ -3,17 +3,32 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=sticky007&color=blueviolet)](https://github.com/sticky007)
 [![GitHub followers](https://img.shields.io/github/followers/sticky007?label=Follow&style=social)](https://github.com/sticky007)
 
-## 🔐 Cybersecurity Professional | Threat Intelligence Analyst
+## 🔐 Cybersecurity Professional | Threat Researcher & Incident Responder
 
 > "Securing the digital frontier, one threat at a time"
 
 ### 🛡️ About Me
 
-I'm a passionate cybersecurity professional specializing in **Threat Intelligence** and **Cyber Threat Analysis**. I develop tools and solutions to help organizations understand and combat cyber threats effectively.
+I'm a seasoned cybersecurity professional with extensive experience in **threat research**, **dark web intelligence**, **OSINT**, **incident response**, and **threat hunting**. I specialize in combating cyber threats through advanced analysis, intelligence gathering, and proactive defense strategies.
 
-- 🔍 **Focus Areas**: Threat Intelligence, CTI Tools, Digital Forensics, Security Research
-- 🛠️ **Tech Stack**: Python, Docker, Flask, JavaScript, Cybersecurity Frameworks
-- 📊 **Interests**: Malware Analysis, Threat Hunting, Incident Response, Open Source Security
+- 🔍 **Core Expertise**: Threat Research, Dark Web Analysis, OSINT, Incident Response, Threat Hunting
+- 🛠️ **Technical Stack**: Python, Docker, Flask, JavaScript, Cybersecurity Frameworks
+- 🎯 **Specializations**: Malware Analysis, APT Tracking, Red Team Operations, AI Security
+
+### 💼 Professional Experience
+
+#### Current Role: Senior Threat Researcher & Incident Responder
+- **Threat Intelligence Analysis** - Advanced CTI operations and threat actor profiling
+- **Dark Web Monitoring** - Intelligence gathering from underground sources
+- **OSINT Operations** - Open source intelligence collection and analysis
+- **Incident Response** - Leading response efforts for major security incidents
+- **Threat Hunting** - Proactive threat detection and adversary tracking
+
+#### Previous Experience
+- **Senior Incident Responder** - Led complex incident investigations and containment
+- **CTI Analyst** - Threat intelligence analysis and reporting
+- **SOC Analyst** - Security operations center monitoring and response
+- **IT & Network Support** - Infrastructure security and network defense
 
 ### 🚀 Featured Projects
 
@@ -23,7 +38,7 @@ I'm a passionate cybersecurity professional specializing in **Threat Intelligenc
 
 Professional drag-and-drop Diamond Model diagramming tool for CTI analysts. Create stunning threat intelligence diagrams with ease.
 
-**Tech Stack**: Python, Flask, JavaScript, Docker, SVG  
+**Tech Stack**: Python, Flask, JavaScript, Docker, SVG
 **Features**: 6 node types, customizable fonts, export to SVG/PNG/JSON
 
 #### 🔍 [SVG Analyzer](https://github.com/sticky007/SVG_Analyzer)
@@ -40,20 +55,36 @@ Advanced SVG analysis and manipulation tool for security researchers and develop
 
 #### 💻 Technical Skills
 ```text
-Threat Intelligence    ████████████████████░   95%
-Python Development    ████████████████████░   90%
-Docker & Containers   ████████████████████░   85%
-Web Security          ████████████████████░   80%
-Malware Analysis      ████████████████████░   75%
-Digital Forensics     ████████████████████░   70%
+Threat Research        ████████████████████░   95%
+OSINT & Dark Web       ████████████████████░   92%
+Incident Response      ████████████████████░   90%
+Threat Hunting         ████████████████████░   88%
+Malware Analysis       ████████████████████░   85%
+APT Tracking           ████████████████████░   85%
+Python Development     ████████████████████░   90%
+Red Team Operations    ████████████████████░   82%
+AI Security            ████████████████████░   78%
 ```
 
-#### 🛠️ Tools & Technologies
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+#### 🔧 Core Competencies
+- **Threat Intelligence**: Advanced CTI, IOC analysis, threat actor profiling
+- **Malware & Spyware**: Reverse engineering, behavioral analysis, signature creation
+- **OSINT**: Dark web monitoring, social media intelligence, data correlation
+- **Incident Response**: Containment, eradication, recovery, lessons learned
+- **Threat Hunting**: Proactive detection, adversary emulation, pattern analysis
+- **Red Team**: Penetration testing, vulnerability assessment, exploit development
+- **Training & Coaching**: Security awareness, team development, knowledge transfer
+- **Log Analysis**: SIEM, EDR, network traffic analysis, anomaly detection
+
+### 🏃‍♂️ Beyond Cybersecurity
+
+When I'm not hunting threats, you'll find me:
+
+- **💪 Calisthenics** - Bodyweight training and functional fitness
+- **🏊‍♂️ Swimming** - Endurance training and stress relief
+- **👨‍🍳 Cooking** - Culinary experiments and healthy eating
+
+*"Balance in life leads to balance in security."*
 
 ### 📈 GitHub Stats
 
@@ -67,10 +98,11 @@ Digital Forensics     ███████████████████�
 
 ### 🔍 Current Focus
 
-- 🔬 **Research**: Advanced threat intelligence frameworks
-- 🛠️ **Development**: Open-source cybersecurity tools
-- 📚 **Learning**: Advanced penetration testing techniques
-- 🤝 **Community**: Contributing to CTI and security research
+- 🔬 **Research**: Advanced persistent threats and emerging attack vectors
+- 🛠️ **Development**: Open-source cybersecurity tools and frameworks
+- 📚 **Learning**: AI/ML applications in cybersecurity
+- 🤝 **Community**: Training and mentoring aspiring security professionals
+- 🎯 **Innovation**: Developing cutting-edge threat detection solutions
 
 ### 📞 Connect With Me
 
@@ -85,26 +117,28 @@ Digital Forensics     ███████████████████�
 ### 🎯 Recent Activity
 
 <!--START_SECTION:activity-->
-- 🔐 Working on Diamond Model Builder - Professional CTI diagramming tool
-- 🔍 Developing SVG Analyzer for security research
-- 📚 Studying advanced threat intelligence techniques
-- 🤝 Contributing to open-source cybersecurity projects
+- 🔐 Leading threat research on advanced persistent threats
+- 🔍 Conducting dark web intelligence operations
+- 📊 Developing AI-powered threat detection systems
+- 🛠️ Building open-source security tools for the community
+- 📚 Mentoring junior security analysts and researchers
 <!--END_SECTION:activity-->
 
 ### 🏆 Achievements
 
-- ✅ Created Diamond Model Builder - Professional CTI tool
-- ✅ Developed SVG Analyzer for security research
-- ✅ Active contributor to cybersecurity community
-- ✅ Passionate about threat intelligence and security research
+- ✅ **Senior Threat Researcher** - Leading complex threat investigations
+- ✅ **Incident Response Leader** - Successfully contained major breaches
+- ✅ **Open Source Contributor** - Developed tools used by security community
+- ✅ **Red Team Practitioner** - Conducted advanced penetration testing
+- ✅ **AI Security Enthusiast** - Exploring ML applications in cybersecurity
 
 ---
 
 <div align="center">
 
-**🔐 Securing the digital world, one commit at a time**
+**🔐 Protecting organizations from the shadows of cyberspace**
 
-⭐ **Feel free to star my repositories if you find them useful!**
+⭐ **Star my repositories if they help your security journey!**
 
 [💎 Diamond Model Builder](https://github.com/sticky007/diamond-model-builder) • [🔍 SVG Analyzer](https://github.com/sticky007/SVG_Analyzer) • [📧 Contact Me](mailto:sticky.afrojack@proton.me)
 
@@ -112,4 +146,4 @@ Digital Forensics     ███████████████████�
 
 ---
 
-*"The best defense is a good offense, and the best offense starts with knowledge."*
+*"In cybersecurity, knowledge is power, but wisdom is protection."*
